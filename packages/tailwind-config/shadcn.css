@@ -1,0 +1,140 @@
+/*
+ * Adapted from:
+ * https://github.com/shadcn-ui/ui/blob/7c9eaba1c0a6404c990c144a654792e3313c650d/apps/v4/content/docs/installation/manual.mdx#configure-styles
+ *
+ * Copyright (c) 2023 shadcn
+ * SPDX-License-Identifier: MIT
+ *
+ * Modifications Copyright (c) 2026 piperup
+ * Changes:
+ * - Update color variables.
+ *
+ * Full license text:
+ * /LICENSES/shadcn-MIT.txt
+ */
+
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import './shadcn-tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+:root {
+  --radius: 0.625rem;
+  --background: #fff5ee;
+  --foreground: #011f5b;
+  --card: #fffafa;
+  --card-foreground: #011f5b;
+  --popover: #fef2e9;
+  --popover-foreground: #011f5b;
+  --primary: #589aeb;
+  --primary-foreground: #fff5ee;
+  --secondary: #fde0ce;
+  --secondary-foreground: #011f5b;
+  --muted: #fde0ce;
+  --muted-foreground: #606885;
+  --accent: #f58025;
+  --accent-foreground: #fffaf0;
+  --destructive: #ffa6c9;
+  --border: #e0e7ed;
+  --input: #e0e3e0;
+  --ring: #89cff0;
+  --chart-1: #589aeb;
+  --chart-2: #f58025;
+  --chart-3: #2e8b57;
+  --chart-4: #b56de0;
+  --chart-5: #d40055;
+  --sidebar: #faf0e6;
+  --sidebar-foreground: #011f5b;
+  --sidebar-primary: #589aeb;
+  --sidebar-primary-foreground: #fff5ee;
+  --sidebar-accent: #589aeb;
+  --sidebar-accent-foreground: #fff5ee;
+  --sidebar-border: #011f5b;
+  --sidebar-ring: #89cff0;
+}
+
+.dark {
+  --background: #010b13;
+  --foreground: #fffafa;
+  --card: #0d1821;
+  --card-foreground: #fffafa;
+  --popover: #211c1c;
+  --popover-foreground: #fffafa;
+  --primary: #89cff0;
+  --primary-foreground: #010b13;
+  --secondary: #252525;
+  --secondary-foreground: #fffafa;
+  --muted: #252525;
+  --muted-foreground: #fde0ce;
+  --accent: #f5deb3;
+  --accent-foreground: #010b13;
+  --destructive: #d14152;
+  --border: #2c2c2c;
+  --input: #353839;
+  --ring: #333333;
+  --chart-1: #89cff0;
+  --chart-2: #ffb066;
+  --chart-3: #4cd7a0;
+  --chart-4: #c792ea;
+  --chart-5: #ff6fa5;
+  --sidebar: #111111;
+  --sidebar-foreground: #fffafa;
+  --sidebar-primary: #89cff0;
+  --sidebar-primary-foreground: #010b13;
+  --sidebar-accent: #89cff0;
+  --sidebar-accent-foreground: #010b13;
+  --sidebar-border: #262626;
+  --sidebar-ring: #333333;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
